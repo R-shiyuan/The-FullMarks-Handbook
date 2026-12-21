@@ -1,0 +1,22 @@
+Velour Velvet
+Photography by colormass, processing by Rico Cilliers
+https://polyhaven.com/a/velour_velvet
+CC0 1.0 — https://polyhaven.com/license
+
+Original Poly Haven 1K JPG maps used for the curtain
+velour_velvet_diff_1k.jpg
+velour_velvet_nor_gl_1k.jpg
+velour_velvet_rough_1k.jpg
+
+Curtain motion for Act01_Ceremony
+Source of wind motion: Curtain Parametric Animated, by Joris LM
+https://www.blendkit.com/asset-gallery-detail/b2c1f06e-6305-43f8-8fcd-caeeb899ccf2/
+Blendkit Royalty Free (not CC0)
+https://www.blendkit.com/docs/licenses/licensing-faq/
+Use as part of the game. Do not distribute the original model or sell the asset separately.
+
+The two wind tracks were resampled, damped and looped on a new pair of full-height stage panels.
+The center draw and settling motion were simulated for this auditorium with Blender Cloth.
+Curtain_Stage.asset and Act01_Drape.exr are a pair. The linear RGBAHalf texture stores
+local XYZ offsets and fold shading, with 4050 columns (two 81 x 25 panels) and 229 frames.
+Keep compression, mipmaps and import resizing disabled.

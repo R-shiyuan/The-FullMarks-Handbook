@@ -57,10 +57,12 @@ desktop.ini
 
 # ==============================================================
 # MCP 本地包：不随仓库分发
-# 说明：该包实际放在 D:\GameProject\MCP\mcp-unity，
-#       通过 Packages/manifest.json 的 file: 路径引用。
-#       下面两条是保险：万一有人把包拷回工程里，也不会被提交。
+# 本机连接设置和本地包均留在开发机上。
 # ==============================================================
+/ProjectSettings/McpUnitySettings.json
+/.mcp.json
+/.vscode/mcp.json
+/.cursor/mcp.json
 /Packages/com.gamelovers.mcp-unity/
 /[Aa]ssets/**/Server~/
 node_modules/
