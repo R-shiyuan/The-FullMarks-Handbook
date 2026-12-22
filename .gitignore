@@ -69,3 +69,8 @@ node_modules/
 
 # MCP 桥接令牌（每次启动重新生成）
 /[Ll]ibrary/McpUnity/
+
+# --- Locus 本机工具与知识库：不随游戏仓库分发 ---
+/Locus/
+/Packages/com.farlocus.locus/
+/Directory.Build.props
