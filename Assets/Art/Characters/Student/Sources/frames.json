@@ -1,0 +1,491 @@
+{
+  "canvas": [
+    448,
+    448
+  ],
+  "pixelsPerUnit": 100,
+  "sidePivot": [
+    224,
+    16
+  ],
+  "topDownPivot": [
+    224,
+    224
+  ],
+  "frames": [
+    {
+      "name": "Front_Walk_0",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        100,
+        0,
+        370,
+        375
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        48,
+        14,
+        237,
+        362
+      ],
+      "anchorInCleanBounds": [
+        94.5,
+        346
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 37054
+    },
+    {
+      "name": "Front_Walk_1",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        405,
+        0,
+        685,
+        375
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        46,
+        15,
+        235,
+        364
+      ],
+      "anchorInCleanBounds": [
+        94.5,
+        347
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 36722
+    },
+    {
+      "name": "Front_Walk_2",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        715,
+        0,
+        985,
+        375
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        24,
+        17,
+        213,
+        366
+      ],
+      "anchorInCleanBounds": [
+        94.5,
+        347
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 36722
+    },
+    {
+      "name": "Back_Walk_0",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        100,
+        375,
+        370,
+        730
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        52,
+        7,
+        228,
+        340
+      ],
+      "anchorInCleanBounds": [
+        88.0,
+        331
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 35218
+    },
+    {
+      "name": "Back_Walk_1",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        405,
+        375,
+        685,
+        730
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        46,
+        7,
+        222,
+        340
+      ],
+      "anchorInCleanBounds": [
+        88.0,
+        331
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 34307
+    },
+    {
+      "name": "Back_Walk_2",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        715,
+        375,
+        985,
+        730
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        40,
+        2,
+        216,
+        335
+      ],
+      "anchorInCleanBounds": [
+        88.0,
+        331
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 34307
+    },
+    {
+      "name": "Left_Walk_0",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        100,
+        730,
+        370,
+        1100
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        46,
+        8,
+        250,
+        335
+      ],
+      "anchorInCleanBounds": [
+        102.0,
+        325
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 36216
+    },
+    {
+      "name": "Left_Walk_1",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        405,
+        730,
+        685,
+        1100
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        45,
+        8,
+        248,
+        338
+      ],
+      "anchorInCleanBounds": [
+        101.5,
+        328
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 38271
+    },
+    {
+      "name": "Left_Walk_2",
+      "source": "WalkSheet.png",
+      "rectTopLeft": [
+        715,
+        730,
+        985,
+        1100
+      ],
+      "scale": 1.0,
+      "cleanBoundsInCrop": [
+        33,
+        8,
+        238,
+        334
+      ],
+      "anchorInCleanBounds": [
+        102.5,
+        324
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 38788
+    },
+    {
+      "name": "Front_Run_0",
+      "source": "ActionSheet.png",
+      "rectTopLeft": [
+        90,
+        0,
+        260,
+        237
+      ],
+      "scale": 1.5,
+      "cleanBoundsInCrop": [
+        28,
+        6,
+        153,
+        223
+      ],
+      "anchorInCleanBounds": [
+        62.5,
+        215
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 14968
+    },
+    {
+      "name": "Front_Run_1",
+      "source": "ActionSheet.png",
+      "rectTopLeft": [
+        260,
+        0,
+        440,
+        237
+      ],
+      "scale": 1.5,
+      "cleanBoundsInCrop": [
+        16,
+        6,
+        141,
+        223
+      ],
+      "anchorInCleanBounds": [
+        62.5,
+        215
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 14968
+    },
+    {
+      "name": "Back_Run_0",
+      "source": "ActionSheet.png",
+      "rectTopLeft": [
+        450,
+        0,
+        615,
+        237
+      ],
+      "scale": 1.5,
+      "cleanBoundsInCrop": [
+        16,
+        6,
+        137,
+        223
+      ],
+      "anchorInCleanBounds": [
+        60.5,
+        215
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 14593
+    },
+    {
+      "name": "Back_Run_1",
+      "source": "ActionSheet.png",
+      "rectTopLeft": [
+        620,
+        0,
+        800,
+        237
+      ],
+      "scale": 1.5,
+      "cleanBoundsInCrop": [
+        8,
+        12,
+        129,
+        229
+      ],
+      "anchorInCleanBounds": [
+        60.5,
+        215
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 14593
+    },
+    {
+      "name": "Left_Run_0",
+      "source": "ActionSheet.png",
+      "rectTopLeft": [
+        90,
+        237,
+        275,
+        470
+      ],
+      "scale": 1.5,
+      "cleanBoundsInCrop": [
+        22,
+        0,
+        179,
+        210
+      ],
+      "anchorInCleanBounds": [
+        78.5,
+        208
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 17096
+    },
+    {
+      "name": "Left_Run_1",
+      "source": "ActionSheet.png",
+      "rectTopLeft": [
+        275,
+        237,
+        445,
+        470
+      ],
+      "scale": 1.5,
+      "cleanBoundsInCrop": [
+        5,
+        0,
+        157,
+        209
+      ],
+      "anchorInCleanBounds": [
+        76.0,
+        207
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        432
+      ],
+      "opaqueComponentPixels": 16841
+    },
+    {
+      "name": "TopDown_Walk_0",
+      "source": "TopDownSheet.png",
+      "rectTopLeft": [
+        100,
+        45,
+        670,
+        700
+      ],
+      "scale": 0.55,
+      "cleanBoundsInCrop": [
+        57,
+        65,
+        542,
+        633
+      ],
+      "anchorInCleanBounds": [
+        243,
+        220
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        224
+      ],
+      "opaqueComponentPixels": 154537
+    },
+    {
+      "name": "TopDown_Walk_1",
+      "source": "TopDownSheet.png",
+      "rectTopLeft": [
+        780,
+        45,
+        1310,
+        700
+      ],
+      "scale": 0.55,
+      "cleanBoundsInCrop": [
+        45,
+        22,
+        529,
+        633
+      ],
+      "anchorInCleanBounds": [
+        250,
+        263
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        224
+      ],
+      "opaqueComponentPixels": 175823
+    },
+    {
+      "name": "TopDown_Walk_2",
+      "source": "TopDownSheet.png",
+      "rectTopLeft": [
+        1475,
+        45,
+        2040,
+        700
+      ],
+      "scale": 0.55,
+      "cleanBoundsInCrop": [
+        44,
+        18,
+        528,
+        635
+      ],
+      "anchorInCleanBounds": [
+        241,
+        267
+      ],
+      "destinationAnchorTopLeft": [
+        224,
+        224
+      ],
+      "opaqueComponentPixels": 175976
+    }
+  ],
+  "unverifiedActions": [
+    "Jump",
+    "Hit",
+    "Climb"
+  ],
+  "notes": "Right-facing animations mirror Left via SpriteRenderer.flipX. Top-down has one authored orientation only."
+}
