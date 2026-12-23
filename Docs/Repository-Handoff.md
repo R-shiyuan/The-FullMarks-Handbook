@@ -3,6 +3,7 @@
 ## 本次交付范围
 
 - 大一考试关：`Assets/Scenes/FreshmanExam.unity`，两题界面、词条编辑、画路与搜索模拟。
+- 大二A循光回廊：`Assets/Scenes/SophomoreCorridor.unity`，v11回廊解谜、情境式HUD与A/B出口反馈；缺失美术暂用程序图形，详见`Docs/Sophomore-Corridor-Handoff.md`。
 - 公共学生动画：18张清理帧、11段动画、两套控制器与两个示例Prefab；尚未替换已有校园/考试关角色。
 - Unity版本：6000.6.7f1，URP、新输入系统。
 - 队友无需安装Locus。本机Locus工具和知识库不随游戏仓库分发。
@@ -16,6 +17,13 @@
 | `Docs/Exam-Art-Handoff.md` | 考试关已接入素材、美术缺件与验证范围 |
 | `Docs/Student-Animation-Handoff.md` | 公共角色动画使用、来源、导出与限制 |
 | `Docs/Repository-Handoff.md` | 本交接清单 |
+| `Docs/Sophomore-Corridor-Handoff.md` | 循光操作、占位素材需求、验证和边界 |
+| `Docs/Sophomore-Corridor-Art-Handoff.md` | 已确认的美术交接基线、分件清单、照明目标、样张验收与待队友确认细项 |
+| `Assets/Scenes/SophomoreCorridor.unity` | 独立大二A场景及.meta |
+| `Assets/Scripts/Corridor/` | 回廊规则、占位绘制、HUD和输入入口；含同级.meta |
+| `Assets/Editor/CorridorTools.cs`、`Assets/Editor/CorridorTraversalVerification.cs`、`Assets/Editor/CorridorUpperLayoutVerification.cs` | 场景入口；168项规则、76项连续A/B通关、2412项全屏布局及9928项上层演出光带检查；含.meta |
+| `Assets/Art/Resources/Exam/Exam_CharacterWalk.png.meta` | 修复三张侧向切片负坐标；原有效Sprite标识保留 |
+| `Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta` | 字体导入配置由版本2升级到4；GUID保留 |
 | `Assets/Scenes/FreshmanExam.unity` | 挂载ExamDirector并引用正式字体的考试场景 |
 | `Assets/Scripts/Exam/` | 考试界面、输入与两题纯逻辑 |
 | `Assets/Art/Resources/Exam/` | 运行时Resources.Load所需资源；即使没有场景直接引用也不要漏交 |
@@ -29,11 +37,11 @@
 | `Assets/Editor/ExamTypographyPreview.cs` | 字体预览工具；非运行必需，可随维护工具一起交付 |
 | `Assets/Editor/StudentAnimationAssets.cs` | 公共动画首次生成与资源自检；已有资源不要重新生成 |
 | `Tools/CharacterAnimation/extract_frames.py` | 可重现帧提取；仅重提取时需要Python和Pillow，运行Unity游戏不需要 |
-| `ProjectSettings/EditorBuildSettings.asset` | 已把考试场景加入构建列表；不代表已接入GameFlow |
+| `ProjectSettings/EditorBuildSettings.asset` | 已把考试与循光场景加入构建列表；不代表已接入GameFlow |
 
 上述新增Assets目录的同级.meta也要提交，例如`Assets/Scripts/Exam.meta`、`Assets/Art/Characters.meta`、`Assets/Art/Resources/Exam.meta`、`Assets/TextMesh Pro.meta`。不要重新生成或遗漏GUID。
 
-字体SDF约16.25 MiB，不是缓存，不能为减小提交而删除。是否采用Git LFS应沿用团队规则，本轮未更改LFS或历史。
+字体SDF不是缓存，不能为减小提交而删除；循光新增用字会使动态SDF字形数据增长，需审阅并提交必要增量。是否采用Git LFS应沿用团队规则，本轮未更改LFS或历史。
 
 ## 不提交
 
@@ -77,13 +85,15 @@
 3. 运行`Tools/考试关/自检两题逻辑`，试玩两题的选词、拖拽、单步、暂停/继续、修改后重置、成功/失败反馈；检查中文和素材是否缺失。
 4. 公共角色入口为`Assets/Prefabs/Characters/Student.prefab`与`Assets/Prefabs/Characters/StudentTopDown.prefab`；运行`Tools/角色动画/自检公共学生动画`，具体接口见动画交接说明。
 5. 在16:9与4:3窗口查看等比缩放和留边；不要把高DPI下Game窗口的二次放大误认为素材质量问题。
+6. 打开`Assets/Scenes/SophomoreCorridor.unity`试玩循光；运行`Tools/循光回廊/自检规则`、`Tools/循光回廊/自检连续通关`、`Tools/循光回廊/自检全屏布局`和`Tools/循光回廊/自检上层布置`。地图全屏、HUD叠加；月光在开场镜头离开上层后变化，再次到达时已稳定。上层仅必要演出光带亮起，其余背景保持黑暗；月光穿过亮区仍保留冷色层次。美术先看`Docs/Sophomore-Corridor-Art-Handoff.md`，程序与人工验收见`Docs/Sophomore-Corridor-Handoff.md`。
 
 ## 交接边界与剩余工作
 
+- 循光回廊本轮只做解谜与两个出口反馈，尚未接入分享会剧情、观星玩法、GameFlow和全局存档；当前场景与人物为占位表现。
 - 考试场景已可独立运行，但尚未接入GameFlow/StoryNode正式流程；本轮不含交卷/成绩页、宝典HUD或存档流程接入。
 - 明确美术缺件是透明底铅笔；迷宫墙体/通路皮肤、搜索状态样式和屏幕按钮为可选完善，详见美术清单。
 - 公共动画已有待机/行走/跑步；右向镜像左向，俯视只有一个原画朝向且Run回退Walk。跳跃、受击、爬梯未制作成动画。
-- 已有Editor编译、两题交互及动画检查记录；尚未进行无Locus全新克隆验证或独立Player构建。提交前/合并后建议团队补做这些检查。
+- 已有Editor编译、两题交互及动画检查记录；循光已构建独立Development Player并完成定向动作重放，但不是完整人工通关。尚未进行无Locus全新克隆验证；各关具体覆盖范围见各自交接文档，合并后建议团队补做干净环境检查。
 - 完整总设计仍需通过团队渠道共享；不把本机Locus知识库或桌面路径当作队友已获得的共享资料。
 
 ## 提交/推送前
@@ -93,4 +103,4 @@
 3. 执行`git diff --cached --check`检查空白/冲突标记；再用`git diff --cached -- Packages/packages-lock.json ProjectSettings/ProjectSettings.asset`复核配置范围。
 4. 可执行`git diff --cached --name-only -- Locus Packages/com.farlocus.locus Directory.Build.props`，预期没有输出。
 5. 检查场景、脚本、字体、Resources素材和.meta是完整的一组，再创建本地commit。
-6. 当前工作分支为`feature/zzz`，远程为`origin`。确认目标分支与团队约定后再推送；本轮没有代为暂存、提交、推送或修改远程。
+6. 上轮`feature/zzz`已经合并，本轮基线为`main`的`d0b4a10`；用户已确认美术需求交接并授权推送。本轮使用`feature/sophomore-corridor`交付，供队友审阅与合并；不直接更新`main`，不强推，也不重复推送旧分支。
