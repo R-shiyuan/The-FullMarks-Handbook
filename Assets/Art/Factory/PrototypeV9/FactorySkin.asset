@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cadf92f4b754a3b428903c50bc404638, type: 3}
+  m_Name: FactorySkin
+  m_EditorClassIdentifier: Assembly-CSharp::University.Factory.FactorySkin
+  Body: {fileID: 11400000, guid: 743161d559f84cf4aaad6a2ee8a7466f, type: 2}
+  BodyBold: {fileID: 11400000, guid: f007bec50c369be4692d8148f108ebf8, type: 2}
+  Display: {fileID: 11400000, guid: 93cc87255253238499ced942ea011e29, type: 2}
+  Mono: {fileID: 11400000, guid: 05faa6b43a47e384c998ace61bef629f, type: 2}
+  Terminal: {fileID: 11400000, guid: d3cbef75af4935b47bca7b7e1229a5be, type: 2}
+  Atlas: {fileID: 2800000, guid: c212303f890cc5d4881fcb0cccee6115, type: 3}
+  CrtOverlay: {fileID: 2100000, guid: acc0f25c62693aa49809629b501d2a57, type: 2}
+  TerminalGlow: {fileID: 2100000, guid: 8e8fd836f40ac0748807b1d0e8d4a264, type: 2}
+  Floors:
+  - serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0.375
+    height: 0.1875
+  - serializedVersion: 2
+    x: 0.37597656
+    y: 0
+    width: 0.375
+    height: 0.1875
+  - serializedVersion: 2
+    x: 0
+    y: 0.18847656
+    width: 0.375
+    height: 0.1875
+  - serializedVersion: 2
+    x: 0
+    y: 0.37695312
+    width: 0.375
+    height: 0.1875
+  Devices:
+  - serializedVersion: 2
+    x: 0.9404297
+    y: 0
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.7519531
+    y: 0.09472656
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.7998047
+    y: 0.09472656
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.84765625
+    y: 0.09472656
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.8955078
+    y: 0.09472656
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.9433594
+    y: 0.09472656
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.18945312
+    y: 0.5654297
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.23730469
+    y: 0.5654297
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0.28515625
+    y: 0.5654297
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0
+    y: 0.66015625
+    width: 0.046875
+    height: 0.046875
+  Terminals:
+  - serializedVersion: 2
+    x: 0
+    y: 0.7080078
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0
+    y: 0.7558594
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0
+    y: 0.80371094
+    width: 0.046875
+    height: 0.046875
+  - serializedVersion: 2
+    x: 0
+    y: 0.8515625
+    width: 0.046875
+    height: 0.046875
+  Breakers:
+  - serializedVersion: 2
+    x: 0
+    y: 0.5654297
+    width: 0.09375
+    height: 0.09375
+  - serializedVersion: 2
+    x: 0.09472656
+    y: 0.5654297
+    width: 0.09375
+    height: 0.09375
+  Glass:
+    serializedVersion: 2
+    x: 0.98828125
+    y: 0
+    width: 0.01171875
+    height: 0.01171875
+  Metal:
+    serializedVersion: 2
+    x: 0.98828125
+    y: 0.0126953125
+    width: 0.01171875
+    height: 0.01171875
+  Kit:
+    serializedVersion: 2
+    x: 0.7519531
+    y: 0
+    width: 0.1875
+    height: 0.09375
+  White:
+    serializedVersion: 2
+    x: 0.98828125
+    y: 0.025390625
+    width: 0.0014648438
+    height: 0.0014648438

@@ -4,9 +4,23 @@
 
 - 大一考试关：`Assets/Scenes/FreshmanExam.unity`，两题界面、词条编辑、画路与搜索模拟。
 - 大二A循光回廊：`Assets/Scenes/SophomoreCorridor.unity`，v11回廊解谜、情境式HUD与A/B出口反馈；缺失美术暂用程序图形，详见`Docs/Sophomore-Corridor-Handoff.md`。
+- 大三A流水线见习：`Assets/Scenes/JuniorFactory.unity`，按确认的v9移植俯视工厂、完整工单与CRT终端；详见`Docs/Junior-Factory-Handoff.md`。当前为获用户认可的独立试玩，按授权随工厂分支交付；未接入主流程。
 - 公共学生动画：18张清理帧、11段动画、两套控制器与两个示例Prefab；尚未替换已有校园/考试关角色。
 - Unity版本：6000.6.7f1，URP、新输入系统。
 - 队友无需安装Locus。本机Locus工具和知识库不随游戏仓库分发。
+
+## 美术交付入口
+
+以下历次产出的文档均随本分支保留，不需要另找本机资料：
+
+| 范围 | 交付文档 |
+|---|---|
+| 大一考试关 | [美术补件与交接清单](Exam-Art-Handoff.md) |
+| 大二A循光回廊 | [美术资源需求](Sophomore-Corridor-Art-Handoff.md) |
+| 公共学生人物 | [动画接入、现有动作与缺口](Student-Animation-Handoff.md) |
+| 大三A流水线见习 | [美术交付与替换边界](Junior-Factory-Art-Handoff.md) |
+
+已有文档中的“可选完善”不表示全部需要重画；按各关已接入项、缺件和待审样范围执行。毕业典礼／校园尚无本轮产出的独立美术交付专文，不把未确认的需求补写成已定任务。
 
 ## 建议提交（包含各文件及文件夹的.meta）
 
@@ -22,6 +36,12 @@
 | `Assets/Scenes/SophomoreCorridor.unity` | 独立大二A场景及.meta |
 | `Assets/Scripts/Corridor/` | 回廊规则、占位绘制、HUD和输入入口；含同级.meta |
 | `Assets/Editor/CorridorTools.cs`、`Assets/Editor/CorridorTraversalVerification.cs`、`Assets/Editor/CorridorUpperLayoutVerification.cs` | 场景入口；168项规则、76项连续A/B通关、2412项全屏布局及9928项上层演出光带检查；含.meta |
+| `Docs/Junior-Factory-Handoff.md` | v9工厂试玩入口、现场操作、规则/布局/输入检查与未接入范围 |
+| `Docs/Junior-Factory-Art-Handoff.md` | 已认可的工厂与CRT方向、原型资源现状、替换分层、人物限制及样张验收 |
+| `Docs/Prototypes/` | 已确认的工厂v9原型、参考检查点生成器及JSON；游戏运行不需要Node.js |
+| `Assets/Scripts/Factory/`、`Assets/Scenes/JuniorFactory.unity` | 工厂运行脚本、独立场景及所有.meta |
+| `Assets/Editor/FactoryTools.cs`、`Assets/Editor/FactoryChecks.cs`、`Assets/Editor/FactoryReplicaChecks.cs`、`Assets/Editor/FactoryReadabilityChecks.cs`、`Assets/Editor/FactoryFeedbackChecks.cs`、`Assets/Editor/FactoryCrtChecks.cs`、`Assets/Editor/FactoryPlayChecks.cs` | 工厂入口、规则、界面、可读性、边框与动效、CRT、运行输入检查，含.meta |
+| `Assets/Art/Factory/` | 原型导出图层、图集、字体、CRT shader/材质与许可证，含同级及各子项.meta |
 | `Assets/Art/Resources/Exam/Exam_CharacterWalk.png.meta` | 修复三张侧向切片负坐标；原有效Sprite标识保留 |
 | `Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta` | 字体导入配置由版本2升级到4；GUID保留 |
 | `Assets/Scenes/FreshmanExam.unity` | 挂载ExamDirector并引用正式字体的考试场景 |
@@ -37,11 +57,11 @@
 | `Assets/Editor/ExamTypographyPreview.cs` | 字体预览工具；非运行必需，可随维护工具一起交付 |
 | `Assets/Editor/StudentAnimationAssets.cs` | 公共动画首次生成与资源自检；已有资源不要重新生成 |
 | `Tools/CharacterAnimation/extract_frames.py` | 可重现帧提取；仅重提取时需要Python和Pillow，运行Unity游戏不需要 |
-| `ProjectSettings/EditorBuildSettings.asset` | 已把考试与循光场景加入构建列表；不代表已接入GameFlow |
+| `ProjectSettings/EditorBuildSettings.asset` | 已把考试、循光与流水线见习场景加入构建列表；不代表已接入GameFlow |
 
 上述新增Assets目录的同级.meta也要提交，例如`Assets/Scripts/Exam.meta`、`Assets/Art/Characters.meta`、`Assets/Art/Resources/Exam.meta`、`Assets/TextMesh Pro.meta`。不要重新生成或遗漏GUID。
 
-字体SDF不是缓存，不能为减小提交而删除；循光新增用字会使动态SDF字形数据增长，需审阅并提交必要增量。是否采用Git LFS应沿用团队规则，本轮未更改LFS或历史。
+字体SDF不是缓存，不能为减小提交而删除；循光与工厂新增用字会使动态SDF字形数据增长，需审阅并提交必要增量。本次包含思源黑体SDF数据，保留已有GUID与原始字体；不包含本机LiberationSans自动回退变更。是否采用Git LFS应沿用团队规则，本轮未更改LFS或历史。
 
 ## 不提交
 
@@ -67,16 +87,18 @@
 
 当前唯一实质差异为`runInBackground: 0 → 1`。它会改变游戏失去焦点后的运行行为，不是考试关资源的必要依赖。建议本次不勾选；若团队明确要后台持续运行，再单独提交。不要为处理这一项覆盖其他人的配置改动。
 
-### 当前无实质内容差异的文件
+### 其他本机设置
 
-本轮逐字节规范化换行后与HEAD内容一致，Git diff也没有内容变更：
+以下文件在之前考试交接时无内容差异，但在当前工厂工作区可能已被Unity自动更新。本次均不纳入工厂提交，不能把旧检查结论当成当前无差异：
 
+- `Assets/Settings/PC_RPAsset.asset`
 - `Assets/Settings/UniversalRenderPipelineGlobalSettings.asset`
+- `ProjectSettings/GraphicsSettings.asset`
 - `ProjectSettings/ProjectAuditorSettings.asset`
 - `ProjectSettings/QualitySettings.asset`
 - `ProjectSettings/ShaderGraphSettings.asset`
 
-可不勾选，不需要为了列表干净就恢复、删除或重新生成这些资产。
+同样排除`Assets/_Recovery/`及其.meta。不为列表干净就恢复、删除或重新生成这些资产。
 
 ## 队友接手后怎么检查
 
@@ -87,8 +109,11 @@
 5. 在16:9与4:3窗口查看等比缩放和留边；不要把高DPI下Game窗口的二次放大误认为素材质量问题。
 6. 打开`Assets/Scenes/SophomoreCorridor.unity`试玩循光；运行`Tools/循光回廊/自检规则`、`Tools/循光回廊/自检连续通关`、`Tools/循光回廊/自检全屏布局`和`Tools/循光回廊/自检上层布置`。地图全屏、HUD叠加；月光在开场镜头离开上层后变化，再次到达时已稳定。上层仅必要演出光带亮起，其余背景保持黑暗；月光穿过亮区仍保留冷色层次。美术先看`Docs/Sophomore-Corridor-Art-Handoff.md`，程序与人工验收见`Docs/Sophomore-Corridor-Handoff.md`。
 
+7. 打开`Assets/Scenes/JuniorFactory.unity`或`Tools/流水线见习/打开关卡`试玩工厂。编辑模式运行`自检原型与规则`与`自检界面布局`，工厂Play后运行`自检运行输入与现场通关`（会重置当前试玩订单）。最新864项规则、95项原型复刻交互、502项可读性与接单时序、111项边框／高亮／启动、472项CRT、155项运行检查通过，包含现场配置后自然生产30/30且0异常；不再沿用早期布局数字作为当前版本结果。专项菜单与覆盖见`Docs/Junior-Factory-Handoff.md`，美术见`Docs/Junior-Factory-Art-Handoff.md`。自动推进不等于真人完整通关。
+
 ## 交接边界与剩余工作
 
+- 流水线见习只交付独立v9玩法；地面、设备与终端已使用原型导出图层及原生动态表现，人物仍为程序占位，尚未接入正式人物或团队重制美术；未接NPC、剧情、宝典三路线、大三B隐藏入口、全局星星、存档或GameFlow。未做独立Player与干净克隆验证。
 - 循光回廊本轮只做解谜与两个出口反馈，尚未接入分享会剧情、观星玩法、GameFlow和全局存档；当前场景与人物为占位表现。
 - 考试场景已可独立运行，但尚未接入GameFlow/StoryNode正式流程；本轮不含交卷/成绩页、宝典HUD或存档流程接入。
 - 明确美术缺件是透明底铅笔；迷宫墙体/通路皮肤、搜索状态样式和屏幕按钮为可选完善，详见美术清单。
@@ -103,4 +128,4 @@
 3. 执行`git diff --cached --check`检查空白/冲突标记；再用`git diff --cached -- Packages/packages-lock.json ProjectSettings/ProjectSettings.asset`复核配置范围。
 4. 可执行`git diff --cached --name-only -- Locus Packages/com.farlocus.locus Directory.Build.props`，预期没有输出。
 5. 检查场景、脚本、字体、Resources素材和.meta是完整的一组，再创建本地commit。
-6. 上轮`feature/zzz`已经合并，本轮基线为`main`的`d0b4a10`；用户已确认美术需求交接并授权推送。本轮使用`feature/sophomore-corridor`交付，供队友审阅与合并；不直接更新`main`，不强推，也不重复推送旧分支。
+6. 循光已通过`feature/sophomore-corridor`提交并推送，基线为`e20a173`；大三工厂在其上使用`feature/junior-factory-v9`开发，用户已授权将工厂与历次美术交接文档一起提交推送。本轮只发布工厂分支，不直接更新`main`、强推或重复推送旧分支。该分支包含回廊历史；创建PR前核对最新main与回廊合并状态，不以本机旧main判断远端状态。
