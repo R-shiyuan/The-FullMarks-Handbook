@@ -1,0 +1,5074 @@
+{
+  "Delta": 0.0625,
+  "Cases": [
+    {
+      "Name": "default-missing-field",
+      "Steps": 640,
+      "Commands": [
+        {
+          "Step": 0,
+          "Kind": "power",
+          "On": true
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 0
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 1
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 2
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 3
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 4
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 5
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 6
+        }
+      ],
+      "Checkpoints": [
+        {
+          "Step": 80,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 8,
+          "Bins": [
+            {
+              "Ids": []
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "P001",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P002",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P003",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P004",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P005",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P006",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 344.375,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P007",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 142.5,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P008",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 142.5,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        },
+        {
+          "Step": 160,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 15,
+          "Bins": [
+            {
+              "Ids": []
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "P001",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P002",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P003",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P004",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P005",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P006",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P007",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P008",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P009",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P010",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P011",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P012",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P013",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P014",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P015",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 83.125,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        },
+        {
+          "Step": 320,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 16,
+          "Bins": [
+            {
+              "Ids": []
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "P001",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P002",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P003",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P004",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P005",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P006",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P007",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P008",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P009",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P010",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P011",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P012",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P013",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P014",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P015",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P016",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        },
+        {
+          "Step": 640,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 16,
+          "Bins": [
+            {
+              "Ids": []
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "P001",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P002",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P003",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P004",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P005",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P006",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P007",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P008",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P009",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P010",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P011",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P012",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P013",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P014",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P015",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P016",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        }
+      ]
+    },
+    {
+      "Name": "correct-from-start",
+      "Steps": 3200,
+      "Commands": [
+        {
+          "Step": 0,
+          "Kind": "power",
+          "On": true
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 0
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 1
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 2
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 3
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 4
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 5
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 6
+        },
+        {
+          "Step": 0,
+          "Kind": "configure",
+          "Machine": 2,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 0,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 1,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 300
+          }
+        },
+        {
+          "Step": 0,
+          "Kind": "configure",
+          "Machine": 4,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 2,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 300
+          }
+        },
+        {
+          "Step": 0,
+          "Kind": "configure",
+          "Machine": 5,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 1,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 160
+          }
+        }
+      ],
+      "Checkpoints": [
+        {
+          "Step": 160,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 17,
+          "Bins": [
+            {
+              "Ids": [
+                "P007"
+              ]
+            },
+            {
+              "Ids": [
+                "P008"
+              ]
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "P009",
+              "Stage": 1,
+              "Route": 2,
+              "Distance": 226.875,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P011",
+              "Stage": 1,
+              "Route": 2,
+              "Distance": 51.5625,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P012",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 17.5625,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B010",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 260,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P013",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 486.875,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P015",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P016",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 273.125,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B014",
+              "Stage": 2,
+              "Route": 4,
+              "Distance": 85,
+              "Speed": 170,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P017",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 83.125,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        },
+        {
+          "Step": 640,
+          "Accepted": 12,
+          "Rejected": 0,
+          "History": 73,
+          "Bins": [
+            {
+              "Ids": [
+                "P063"
+              ]
+            },
+            {
+              "Ids": [
+                "P064"
+              ]
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B058",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 980,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B062",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 640,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P065",
+              "Stage": 1,
+              "Route": 2,
+              "Distance": 268.125,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P067",
+              "Stage": 1,
+              "Route": 2,
+              "Distance": 92.8125,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P068",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 56.9375,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B066",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 300,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P069",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 534.375,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P071",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 332.5,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P072",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 298.5,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B070",
+              "Stage": 2,
+              "Route": 4,
+              "Distance": 127.5,
+              "Speed": 170,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P073",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 130.625,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B054",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B050",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B046",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B042",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B038",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B034",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B030",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B026",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B022",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B018",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B014",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B010",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            }
+          ]
+        },
+        {
+          "Step": 1600,
+          "Accepted": 30,
+          "Rejected": 0,
+          "History": 148,
+          "Bins": [
+            {
+              "Ids": []
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B130",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1215,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B134",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1151,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B138",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1087,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B142",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1023,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B146",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 959,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B147",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 895,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B148",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 831,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B126",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B122",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B118",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B114",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B110",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B106",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B102",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B098",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B094",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B090",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B086",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B082",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B078",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B074",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B070",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B066",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B062",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B058",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B054",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B050",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B046",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B042",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B038",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B034",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B030",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B026",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B022",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B018",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B014",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B010",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            }
+          ]
+        },
+        {
+          "Step": 3200,
+          "Accepted": 30,
+          "Rejected": 0,
+          "History": 148,
+          "Bins": [
+            {
+              "Ids": []
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B130",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1215,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B134",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1151,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B138",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1087,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B142",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1023,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B146",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 959,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B147",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 895,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B148",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 831,
+              "Speed": 160,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B126",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B122",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B118",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B114",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B110",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B106",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B102",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B098",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B094",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B090",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B086",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B082",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B078",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B074",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B070",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B066",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B062",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B058",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B054",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B050",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B046",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B042",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B038",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B034",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B030",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B026",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B022",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B018",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B014",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            },
+            {
+              "Id": "B010",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 160
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "repair-with-material-retention",
+      "Steps": 3600,
+      "Commands": [
+        {
+          "Step": 0,
+          "Kind": "power",
+          "On": true
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 0
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 1
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 2
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 3
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 4
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 5
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 6
+        },
+        {
+          "Step": 640,
+          "Kind": "configure",
+          "Machine": 3,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 2,
+            "Operator": 0,
+            "Value": "2",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 1,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 300
+          }
+        },
+        {
+          "Step": 1100,
+          "Kind": "configure",
+          "Machine": 4,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 2,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 300
+          }
+        },
+        {
+          "Step": 1500,
+          "Kind": "configure",
+          "Machine": 5,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 1,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 160
+          }
+        },
+        {
+          "Step": 1800,
+          "Kind": "power",
+          "On": false
+        },
+        {
+          "Step": 1840,
+          "Kind": "power",
+          "On": true
+        },
+        {
+          "Step": 1900,
+          "Kind": "machine",
+          "Machine": 5
+        },
+        {
+          "Step": 1940,
+          "Kind": "machine",
+          "Machine": 5
+        }
+      ],
+      "Checkpoints": [
+        {
+          "Step": 640,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 16,
+          "Bins": [
+            {
+              "Ids": []
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "P001",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P002",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P003",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P004",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P005",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P006",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P007",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P008",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P009",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P010",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P011",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P012",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P013",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P014",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P015",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P016",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        },
+        {
+          "Step": 1000,
+          "Accepted": 0,
+          "Rejected": 9,
+          "History": 57,
+          "Bins": [
+            {
+              "Ids": [
+                "P017",
+                "P019",
+                "P021",
+                "P023",
+                "P025",
+                "P028",
+                "P030",
+                "P033",
+                "P034",
+                "P037"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "P016",
+          "Entities": [
+            {
+              "Id": "P039",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P040",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P042",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P043",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P044",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P046",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P047",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P048",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P049",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P051",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P052",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B050",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1068.75,
+              "Speed": 300,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 1,
+              "Metal": 1
+            },
+            {
+              "Id": "P053",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P054",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P055",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P056",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P057",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B045",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B041",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B038",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B035",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B032",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B029",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B027",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B024",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B020",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            }
+          ]
+        },
+        {
+          "Step": 1300,
+          "Accepted": 0,
+          "Rejected": 10,
+          "History": 57,
+          "Bins": [
+            {
+              "Ids": [
+                "P017",
+                "P019",
+                "P021",
+                "P023",
+                "P025",
+                "P028",
+                "P030",
+                "P033",
+                "P034",
+                "P037"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "P016",
+          "Entities": [
+            {
+              "Id": "P039",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P040",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P042",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P043",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P044",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P046",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P047",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P048",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P049",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P051",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P052",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P053",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P054",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P055",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P056",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P057",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B050",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B045",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B041",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B038",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B035",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B032",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B029",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B027",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B024",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B020",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            }
+          ]
+        },
+        {
+          "Step": 1700,
+          "Accepted": 0,
+          "Rejected": 10,
+          "History": 57,
+          "Bins": [
+            {
+              "Ids": [
+                "P017",
+                "P019",
+                "P021",
+                "P023",
+                "P025",
+                "P028",
+                "P030",
+                "P033",
+                "P034",
+                "P037"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "P016",
+          "Entities": [
+            {
+              "Id": "P039",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P040",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P042",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P043",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P044",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P046",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P047",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P048",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P049",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P051",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P052",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P053",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P054",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P055",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P056",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P057",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B050",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B045",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B041",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B038",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B035",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B032",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B029",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B027",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B024",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B020",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            }
+          ]
+        },
+        {
+          "Step": 1840,
+          "Accepted": 0,
+          "Rejected": 10,
+          "History": 57,
+          "Bins": [
+            {
+              "Ids": [
+                "P017",
+                "P019",
+                "P021",
+                "P023",
+                "P025",
+                "P028",
+                "P030",
+                "P033",
+                "P034",
+                "P037"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "P016",
+          "Entities": [
+            {
+              "Id": "P039",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P040",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P042",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P043",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P044",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P046",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P047",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P048",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P049",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P051",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P052",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P053",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P054",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P055",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P056",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P057",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B050",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B045",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B041",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B038",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B035",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B032",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B029",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B027",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B024",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B020",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            }
+          ]
+        },
+        {
+          "Step": 2000,
+          "Accepted": 0,
+          "Rejected": 10,
+          "History": 57,
+          "Bins": [
+            {
+              "Ids": [
+                "P017",
+                "P019",
+                "P021",
+                "P023",
+                "P025",
+                "P028",
+                "P030",
+                "P033",
+                "P034",
+                "P037"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "P016",
+          "Entities": [
+            {
+              "Id": "P039",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P040",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P042",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P043",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P044",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P046",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P047",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P048",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P049",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P051",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P052",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P053",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P054",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P055",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P056",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P057",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B050",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B045",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B041",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B038",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B035",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B032",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B029",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B027",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B024",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B020",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            }
+          ]
+        },
+        {
+          "Step": 3600,
+          "Accepted": 0,
+          "Rejected": 10,
+          "History": 57,
+          "Bins": [
+            {
+              "Ids": [
+                "P017",
+                "P019",
+                "P021",
+                "P023",
+                "P025",
+                "P028",
+                "P030",
+                "P033",
+                "P034",
+                "P037"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "",
+          "Work": "P016",
+          "Entities": [
+            {
+              "Id": "P039",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P040",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 591,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P042",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 557,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P043",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 523,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P044",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 489,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P046",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 455,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P047",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 421,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P048",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 387,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P049",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 353,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P051",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 319,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P052",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 285,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P053",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P054",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 217,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P055",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 251,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P056",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 183,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P057",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 149,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B050",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B045",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B041",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B038",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B035",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B032",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B029",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B027",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B024",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            },
+            {
+              "Id": "B020",
+              "Glass": 1,
+              "Metal": 1,
+              "Damaged": 1,
+              "Ok": false,
+              "Speed": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "local-cleanup-and-reversed-slots",
+      "Steps": 3200,
+      "Commands": [
+        {
+          "Step": 0,
+          "Kind": "power",
+          "On": true
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 0
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 1
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 2
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 3
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 4
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 5
+        },
+        {
+          "Step": 0,
+          "Kind": "machine",
+          "Machine": 6
+        },
+        {
+          "Step": 0,
+          "Kind": "configure",
+          "Machine": 2,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 1,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 1,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 300
+          }
+        },
+        {
+          "Step": 0,
+          "Kind": "configure",
+          "Machine": 3,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 1,
+            "Operator": 0,
+            "Value": "true",
+            "Yes": 1,
+            "No": 0,
+            "Take1": 0,
+            "Count1": 1,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 300
+          }
+        },
+        {
+          "Step": 0,
+          "Kind": "configure",
+          "Machine": 4,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 1,
+            "Count1": 2,
+            "Take2": 0,
+            "Count2": 1,
+            "TransportSpeed": 300
+          }
+        },
+        {
+          "Step": 0,
+          "Kind": "configure",
+          "Machine": 5,
+          "Config": {
+            "Glass": 2,
+            "Metal": 1,
+            "ScanField": 2,
+            "SortField": 0,
+            "Operator": 0,
+            "Value": "glass",
+            "Yes": 0,
+            "No": 1,
+            "Take1": 0,
+            "Count1": 1,
+            "Take2": 1,
+            "Count2": 1,
+            "TransportSpeed": 180
+          }
+        },
+        {
+          "Step": 200,
+          "Kind": "clearLocal",
+          "Area": 1,
+          "Target": 1
+        },
+        {
+          "Step": 201,
+          "Kind": "clearLocal",
+          "Area": 1,
+          "Target": 2
+        },
+        {
+          "Step": 260,
+          "Kind": "clearBelt",
+          "Target": 2
+        },
+        {
+          "Step": 500,
+          "Kind": "clearLocal",
+          "Area": 2,
+          "Target": -1
+        }
+      ],
+      "Checkpoints": [
+        {
+          "Step": 199,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 21,
+          "Bins": [
+            {
+              "Ids": [
+                "P012"
+              ]
+            },
+            {
+              "Ids": [
+                "P011"
+              ]
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B010",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 720,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P013",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 278.4375,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P015",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 103.125,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P016",
+              "Stage": 1,
+              "Route": 2,
+              "Distance": 67.25,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B014",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 337.5,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P017",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 546.25,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P019",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 344.375,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P020",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 310.375,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B018",
+              "Stage": 2,
+              "Route": 4,
+              "Distance": 127.5,
+              "Speed": 170,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P021",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 142.5,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        },
+        {
+          "Step": 202,
+          "Accepted": 0,
+          "Rejected": 0,
+          "History": 21,
+          "Bins": [
+            {
+              "Ids": [
+                "P012"
+              ]
+            },
+            {
+              "Ids": [
+                "P013"
+              ]
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B010",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 753.75,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P015",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 134.0625,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P016",
+              "Stage": 1,
+              "Route": 2,
+              "Distance": 98.1875,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B014",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 371.25,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P017",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 581.875,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P019",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 380,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P020",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 346,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B018",
+              "Stage": 2,
+              "Route": 4,
+              "Distance": 159.375,
+              "Speed": 170,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P021",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 178.125,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": []
+        },
+        {
+          "Step": 261,
+          "Accepted": 1,
+          "Rejected": 0,
+          "History": 29,
+          "Bins": [
+            {
+              "Ids": [
+                "P020"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "B028",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B014",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1035,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B018",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 652.5,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P021",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 216.5625,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P022",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 41.25,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P023",
+              "Stage": 1,
+              "Route": 2,
+              "Distance": 7.25,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P025",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 475,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B024",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 78.75,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P026",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 273.125,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P027",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 273.125,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P029",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 71.25,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B010",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            }
+          ]
+        },
+        {
+          "Step": 800,
+          "Accepted": 16,
+          "Rejected": 0,
+          "History": 93,
+          "Bins": [
+            {
+              "Ids": [
+                "P083"
+              ]
+            },
+            {
+              "Ids": []
+            }
+          ],
+          "Assembly": "B092",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B076",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1170,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B080",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 787.5,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P085",
+              "Stage": 1,
+              "Route": 3,
+              "Distance": 165,
+              "Speed": 165,
+              "Scanned": true,
+              "Bucket": 1,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B084",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 405,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P086",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 617.5,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P087",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 583.5,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P089",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 415.625,
+              "Speed": 190,
+              "Scanned": true,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "B088",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 22.5,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "P090",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 213.75,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P091",
+              "Stage": 0,
+              "Route": 1,
+              "Distance": 213.75,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            },
+            {
+              "Id": "P093",
+              "Stage": 0,
+              "Route": 0,
+              "Distance": 11.875,
+              "Speed": 190,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 0,
+              "Metal": 0
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B072",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B068",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B064",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B060",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B056",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B052",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B048",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B044",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B040",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B036",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B032",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B028",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B024",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B018",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B014",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B010",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            }
+          ]
+        },
+        {
+          "Step": 3200,
+          "Accepted": 30,
+          "Rejected": 0,
+          "History": 147,
+          "Bins": [
+            {
+              "Ids": [
+                "P143"
+              ]
+            },
+            {
+              "Ids": [
+                "P145"
+              ]
+            }
+          ],
+          "Assembly": "",
+          "Work": "",
+          "Entities": [
+            {
+              "Id": "B132",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1215,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B136",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1151,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B140",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1087,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B144",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 1023,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B146",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 959,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            },
+            {
+              "Id": "B147",
+              "Stage": 3,
+              "Route": 5,
+              "Distance": 895,
+              "Speed": 180,
+              "Scanned": false,
+              "Bucket": 0,
+              "Glass": 2,
+              "Metal": 1
+            }
+          ],
+          "Audits": [
+            {
+              "Id": "B128",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B124",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B120",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B116",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B112",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B108",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B104",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B100",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B096",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B092",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B088",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B084",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B080",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B076",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B072",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B068",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B064",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B060",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B056",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B052",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B048",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B044",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B040",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B036",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B032",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B028",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B024",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B018",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B014",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            },
+            {
+              "Id": "B010",
+              "Glass": 2,
+              "Metal": 1,
+              "Damaged": 0,
+              "Ok": true,
+              "Speed": 180
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

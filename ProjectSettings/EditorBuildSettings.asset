@@ -23,5 +23,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SophomoreCorridor.unity
     guid: 554e6aaf2c0dcde49b2ee4d6ef22281c
+  - enabled: 1
+    path: Assets/Scenes/JuniorFactory.unity
+    guid: 5bfb0c048b005f84ba4c30969c858aa4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

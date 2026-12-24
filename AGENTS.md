@@ -6,7 +6,7 @@
 
 Unity 6000.6.x + URP + 新输入系统，一个 2D 横版叙事游戏（《满分宝典》）。
 没有 asmdef：`Assets/Scripts/` 全在 Assembly-CSharp，`Assets/Editor/` 在 Assembly-CSharp-Editor，加脚本直接放进去。
-Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act01_Ceremony.unity`、`Assets/Scenes/Campus.unity`、`Assets/Scenes/FreshmanExam.unity` 和 `Assets/Scenes/SophomoreCorridor.unity`。考试关与循光回廊均可独立Play，尚未接入 `GameFlow` / `StoryNode`；`Assets/Scenes/SampleScene.unity` 已禁用。
+Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act01_Ceremony.unity`、`Assets/Scenes/Campus.unity`、`Assets/Scenes/FreshmanExam.unity`、`Assets/Scenes/SophomoreCorridor.unity` 和 `Assets/Scenes/JuniorFactory.unity`。考试关、循光回廊与流水线见习均可独立Play，尚未接入 `GameFlow` / `StoryNode`；`Assets/Scenes/SampleScene.unity` 已禁用。
 
 ## 目录与职责
 
@@ -18,6 +18,7 @@ Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act
 | `Assets/Scripts/Handbook/` | 代码建的书本 UI：`HandbookController` 状态机 + 视图/纸张弯曲/数据 |
 | `Assets/Scripts/Exam/` | 大一考试关（界面按美术新设计稿）。`ExamData` 文案/词库/地图、`RoadPuzzle` 与 `SearchPuzzle` 纯逻辑、`ExamUI` 界面、`ExamDirector` 输入与状态机；素材在 `Assets/Art/Resources/Exam/` |
 | `Assets/Scripts/Corridor/` | 大二A循光回廊。`CorridorModel`保留v11规则与地图；`CorridorGraphic`程序占位场景；`CorridorUI`情境式HUD；唯一入口`CorridorDirector`。交接见 `Docs/Sophomore-Corridor-Handoff.md` |
+| `Assets/Scripts/Factory/` | 大三A流水线见习。按确认的v9移植俯视工厂；`FactoryModel`生产规则、`FactoryLayout`逻辑/展示路线、`FactorySession`现场状态、`FactoryGraphic`占位绘制、`FactoryUI`工单/CRT终端、唯一输入入口`FactoryDirector`。交接见 `Docs/Junior-Factory-Handoff.md` |
 | `Assets/Scripts/Characters/` | 公共学生角色逐帧播放接口；不接管移动/输入。素材在 `Assets/Art/Characters/Student/`，示例Prefab在 `Assets/Prefabs/Characters/`，交接见 `Docs/Student-Animation-Handoff.md` |
 | `Assets/Editor/` | Tools 菜单工具；Act01场景维护与考试预览按各自范围执行，`StudentAnimationAssets`提供公共角色资源首次生成及自检 |
 | `Assets/Art/`、`Assets/Audio/` | 模型、网格、材质（含 `VelourVelvet` 幕布 shader）、贴图、音频 |
@@ -26,6 +27,7 @@ Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act
 
 - **UI 全部代码建**：`StageUI.Rect/Paint/Label`，屏幕坐标按 1600×900；考试关例外，自己用 1920×1080 的 Overlay Canvas（`ExamUI`）。流程Prefab为`Assets/Prefabs/GameFlow.prefab`；公共角色示例为`Assets/Prefabs/Characters/Student.prefab`和`Assets/Prefabs/Characters/StudentTopDown.prefab`，尚未替换各关角色。考试素材走`Resources.Load`，公共角色通过Prefab/Animator显式引用。
 - **循光回廊**：玩法以v11为准，本轮止于回廊解谜和A/B出口反馈。地图全屏等比取景、HUD直接叠加，横向1040、纵向随窗口比例变化，原型地图坐标向下为正；只在亮处行动。镜子操作时才展开底部浮层，不挤压地图，记录/暂停冻结模拟，重开要确认。开场Y=600无月光，镜头下移到Y>980后在视野外完成变化，返回上层时已稳定；跳过开场同样处理，不弹支路提示。人物与地图绘制分层、静止不重建网格。保留原型风格，缺失正式动作不能当已完成。星星/记录仅保存本轮运行，不决定全局路线结算。自检用`Tools/循光回廊/自检规则`、`Tools/循光回廊/自检连续通关`、`Tools/循光回廊/自检全屏布局`和`Tools/循光回廊/自检上层布置`。
+- **流水线见习**：以 `Docs/Prototypes/JuniorFactory-v9.html` 中实际运行的 `FactoryV5` 为准，不混入旧版横版/批次模拟器。2000×1400俯视世界、1600×900界面等比留边；逻辑路线长度与展示映射不同。四终端、七机独立配置/启停，靠近F操作；总电闸保留现场，终端/手册暂停。扫描只输出单字段，缺字段等待而非else；A/B槽不预设类型，已分流不重判，已开始批次保留程序快照，每箱入运输带取速度快照，参数变更不清空在途物料。仅局部清理。工单开场给完整规格，30份合格后到04终端确认，不强制先失败。不接剧情/宝典/大三B/全局星星存档。自检菜单为`Tools/流水线见习/自检原型与规则`、`自检界面布局`及Play中的`自检运行输入与现场通关`；运行检查会重置当前试玩订单，详见交接。
 - **公共角色动画**：18张448×448帧、100 PPU、11段循环动画；常规视角脚底pivot(224,16)，俯视中心pivot(224,224)。右向镜像左向，俯视仅一个原画朝向且Run回退Walk；跳跃/受击/爬梯尚未交付。`StudentAnimationPlayer`只播放视觉，UI Image不能直接用SpriteRenderer绑定动画。原图与提取清单保留在Sources，日常自检用`Tools/角色动画/自检公共学生动画`，不要重建已有GUID。
 - **考试关字体与适配**：全部文字使用思源黑体中文 TMP SDF，通过 `ExamDirector.interfaceFont` 绑定。两题各9行中文伪代码，仅保留必要冒号，以四个ASCII空格的实际宽度逐层缩进；正文与槽位统一24号、常规字重，行高40，不自动缩字，不显示花括号、分号或多余圆括号。背景、网页、键盘共用居中1920×1080设计根节点，CanvasScaler Expand完整等比显示，非16:9留边；运行背景用`Exam_LabMonitor_Clean`。
 - **考试关拖拽与词条分组**：悬浮块沿用原键帽字号、字重，自适应文字宽度；以按下时在原键帽上的归一化抓取点作为悬浮块pivot，不加右下偏移，只在屏幕边缘限位。「前方平路被挡」放第三行右侧，第二行原位置恢复物理键。
@@ -57,7 +59,7 @@ Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act
 
 ## 设计资料在哪
 
-- 仓库交接入口：`Docs/Repository-Handoff.md`（提交范围、排除项、运行验证）、`Docs/Exam-Art-Handoff.md`（考试关美术现状与缺件）、`Docs/Student-Animation-Handoff.md`（公共角色动画接入）、`Docs/Sophomore-Corridor-Handoff.md`（循光试玩、占位美术与验证）、`Docs/Sophomore-Corridor-Art-Handoff.md`（已确认的循光美术需求与样张交付）。
+- 仓库交接入口：`Docs/Repository-Handoff.md`（提交范围、排除项、运行验证）、`Docs/Exam-Art-Handoff.md`（考试关美术现状与缺件）、`Docs/Student-Animation-Handoff.md`（公共角色动画接入）、`Docs/Sophomore-Corridor-Handoff.md`（循光试玩、占位美术与验证）、`Docs/Sophomore-Corridor-Art-Handoff.md`（已确认的循光美术需求与样张交付）、`Docs/Junior-Factory-Handoff.md`（v9工厂试玩、操作、原型对照与接入边界）、`Docs/Junior-Factory-Art-Handoff.md`（已认可工厂与CRT方向、分层替换和样张交付）。
 - `Locus/` 是本机知识库，不随仓库交付；队友无需安装 Locus。完整总设计和飞书原始资料需要通过团队渠道另行共享，不要把某位开发者的桌面路径作为仓库运行依赖。
 
 ## 给 AI 的规矩
