@@ -6,7 +6,7 @@
 
 Unity 6000.6.x + URP + 新输入系统，一个 2D 横版叙事游戏（《满分宝典》）。
 没有 asmdef：`Assets/Scripts/` 全在 Assembly-CSharp，`Assets/Editor/` 在 Assembly-CSharp-Editor，加脚本直接放进去。
-Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act01_Ceremony.unity`、`Assets/Scenes/Campus.unity`、`Assets/Scenes/FreshmanExam.unity`、`Assets/Scenes/SophomoreCorridor.unity` 和 `Assets/Scenes/JuniorFactory.unity`。考试关、循光回廊与流水线见习均可独立Play，尚未接入 `GameFlow` / `StoryNode`；`Assets/Scenes/SampleScene.unity` 已禁用。
+Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act01_Ceremony.unity`、`Assets/Scenes/Campus.unity`、`Assets/Scenes/FreshmanExam.unity`、`Assets/Scenes/SophomoreCorridor.unity`、`Assets/Scenes/JuniorFactory.unity`、`Assets/Scenes/JuniorMoon.unity` 和 `Assets/Scenes/JuniorMoonV15.unity`。当前月亮试玩请直接打开v15场景；两版构建条目已核对实际落盘。考试关、循光回廊、流水线见习与月亮观测均可独立Play，尚未接入 `GameFlow` / `StoryNode`；`Assets/Scenes/SampleScene.unity` 已禁用。
 
 ## 目录与职责
 
@@ -19,6 +19,8 @@ Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act
 | `Assets/Scripts/Exam/` | 大一考试关（界面按美术新设计稿）。`ExamData` 文案/词库/地图、`RoadPuzzle` 与 `SearchPuzzle` 纯逻辑、`ExamUI` 界面、`ExamDirector` 输入与状态机；素材在 `Assets/Art/Resources/Exam/` |
 | `Assets/Scripts/Corridor/` | 大二A循光回廊。`CorridorModel`保留v11规则与地图；`CorridorGraphic`程序占位场景；`CorridorUI`情境式HUD；唯一入口`CorridorDirector`。交接见 `Docs/Sophomore-Corridor-Handoff.md` |
 | `Assets/Scripts/Factory/` | 大三A流水线见习。按确认的v9移植俯视工厂；`FactoryModel`生产规则、`FactoryLayout`逻辑/展示路线、`FactorySession`现场状态、`FactoryGraphic`占位绘制、`FactoryUI`工单/CRT终端、唯一输入入口`FactoryDirector`。交接见 `Docs/Junior-Factory-Handoff.md` |
+| `Assets/Scripts/Moon/` | 大三B旧目镜HUD v5保留版，场景`Assets/Scenes/JuniorMoon.unity`；保留旧存档与回归，不再作为新移植基线，见 `Docs/Junior-Moon-Handoff.md` |
+| `Assets/Scripts/MoonV15/` | 大三B当前批准基线：正后方行走镜头v15。原生2.5D屋顶、朝外设备与方向占位人物，独立场景`Assets/Scenes/JuniorMoonV15.unity`；用户已认可当前试玩；规则2883项、运行217项、开场60项、镜头1046样本、屋面484840项通过，视觉1:1尚未完成。试玩/验证见 `Docs/Junior-Moon-v15-Implementation.md`，正式美术需求见 `Docs/Junior-Moon-v15-Art-Handoff.md` |
 | `Assets/Scripts/Characters/` | 公共学生角色逐帧播放接口；不接管移动/输入。素材在 `Assets/Art/Characters/Student/`，示例Prefab在 `Assets/Prefabs/Characters/`，交接见 `Docs/Student-Animation-Handoff.md` |
 | `Assets/Editor/` | Tools 菜单工具；Act01场景维护与考试预览按各自范围执行，`StudentAnimationAssets`提供公共角色资源首次生成及自检 |
 | `Assets/Art/`、`Assets/Audio/` | 模型、网格、材质（含 `VelourVelvet` 幕布 shader）、贴图、音频 |
@@ -59,7 +61,7 @@ Build Settings 里启用了 `Assets/Scenes/Bootstrap.unity`、`Assets/Scenes/Act
 
 ## 设计资料在哪
 
-- 仓库交接入口：`Docs/Repository-Handoff.md`（提交范围、排除项、运行验证）、`Docs/Exam-Art-Handoff.md`（考试关美术现状与缺件）、`Docs/Student-Animation-Handoff.md`（公共角色动画接入）、`Docs/Sophomore-Corridor-Handoff.md`（循光试玩、占位美术与验证）、`Docs/Sophomore-Corridor-Art-Handoff.md`（已确认的循光美术需求与样张交付）、`Docs/Junior-Factory-Handoff.md`（v9工厂试玩、操作、原型对照与接入边界）、`Docs/Junior-Factory-Art-Handoff.md`（已认可工厂与CRT方向、分层替换和样张交付）。
+- 仓库交接入口：`Docs/Repository-Handoff.md`（提交范围、排除项、运行验证）、`Docs/Exam-Art-Handoff.md`（考试关美术现状与缺件）、`Docs/Student-Animation-Handoff.md`（公共角色动画接入）、`Docs/Sophomore-Corridor-Handoff.md`（循光试玩、占位美术与验证）、`Docs/Sophomore-Corridor-Art-Handoff.md`（已确认的循光美术需求与样张交付）、`Docs/Junior-Factory-Handoff.md`（v9工厂试玩、操作、原型对照与接入边界）、`Docs/Junior-Factory-Art-Handoff.md`（已认可工厂与CRT方向、分层替换和样张交付）、`Docs/Junior-Moon-v15-Implementation.md`（当前月亮v15试玩与验证）、`Docs/Junior-Moon-v15-Art-Handoff.md`（已认可2.5D屋顶、方向人物缺口、资源分件和样张验收）。
 - `Locus/` 是本机知识库，不随仓库交付；队友无需安装 Locus。完整总设计和飞书原始资料需要通过团队渠道另行共享，不要把某位开发者的桌面路径作为仓库运行依赖。
 
 ## 给 AI 的规矩
