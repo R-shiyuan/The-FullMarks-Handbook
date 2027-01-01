@@ -1,0 +1,610 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90de5c675e8bbbf46a9770c982f4429d, type: 3}
+  m_Name: MoonSkin
+  m_EditorClassIdentifier: Assembly-CSharp::University.Moon.MoonSkin
+  Atlas: {fileID: 2800000, guid: 41ec18fe0fa57344a8497274e8dcd0d6, type: 3}
+  Layers:
+  - Name: WorkBase
+    UV:
+      serializedVersion: 2
+      x: 0
+      y: 0.7314453
+      width: 0.43945312
+      height: 0.2685547
+    X: 0
+    Y: 0
+    Width: 1800
+    Height: 1100
+  - Name: IntroShade
+    UV:
+      serializedVersion: 2
+      x: 0.4399414
+      y: 0.8339844
+      width: 0.2734375
+      height: 0.16601562
+    X: 0
+    Y: 0
+    Width: 1120
+    Height: 680
+  - Name: Sky-Dawn
+    UV:
+      serializedVersion: 2
+      x: 0.7138672
+      y: 0.8339844
+      width: 0.2734375
+      height: 0.16601562
+    X: 0
+    Y: 0
+    Width: 1120
+    Height: 680
+  - Name: Sky-Night
+    UV:
+      serializedVersion: 2
+      x: 0
+      y: 0.5649414
+      width: 0.2734375
+      height: 0.16601562
+    X: 0
+    Y: 0
+    Width: 1120
+    Height: 680
+  - Name: Roof
+    UV:
+      serializedVersion: 2
+      x: 0.27392578
+      y: 0.5900879
+      width: 0.24194336
+      height: 0.14086914
+    X: 103
+    Y: 103
+    Width: 991
+    Height: 577
+  - Name: City
+    UV:
+      serializedVersion: 2
+      x: 0.5163574
+      y: 0.6147461
+      width: 0.2734375
+      height: 0.11621094
+    X: 0
+    Y: 160
+    Width: 1120
+    Height: 476
+  - Name: ScopeHalo
+    UV:
+      serializedVersion: 2
+      x: 0.7902832
+      y: 0.62841797
+      width: 0.10253906
+      height: 0.10253906
+    X: 0
+    Y: 0
+    Width: 420
+    Height: 420
+  - Name: LampDoor-Done
+    UV:
+      serializedVersion: 2
+      x: 0
+      y: 0.49536133
+      width: 0.19360352
+      height: 0.0690918
+    X: 278
+    Y: 164
+    Width: 793
+    Height: 283
+  - Name: LampDoor
+    UV:
+      serializedVersion: 2
+      x: 0.1940918
+      y: 0.49536133
+      width: 0.18725586
+      height: 0.0690918
+    X: 304
+    Y: 164
+    Width: 767
+    Height: 283
+  - Name: Moon-0-0
+    UV:
+      serializedVersion: 2
+      x: 0.38183594
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-0-1
+    UV:
+      serializedVersion: 2
+      x: 0.44482422
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-0-2
+    UV:
+      serializedVersion: 2
+      x: 0.5078125
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-0-3
+    UV:
+      serializedVersion: 2
+      x: 0.5708008
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-1-0
+    UV:
+      serializedVersion: 2
+      x: 0.63378906
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-1-1
+    UV:
+      serializedVersion: 2
+      x: 0.69677734
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-1-2
+    UV:
+      serializedVersion: 2
+      x: 0.7597656
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-1-3
+    UV:
+      serializedVersion: 2
+      x: 0.8227539
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-2-0
+    UV:
+      serializedVersion: 2
+      x: 0.8857422
+      y: 0.5019531
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-2-1
+    UV:
+      serializedVersion: 2
+      x: 0
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-2-2
+    UV:
+      serializedVersion: 2
+      x: 0.06298828
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-2-3
+    UV:
+      serializedVersion: 2
+      x: 0.12597656
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-3-0
+    UV:
+      serializedVersion: 2
+      x: 0.18896484
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-3-1
+    UV:
+      serializedVersion: 2
+      x: 0.25195312
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-3-2
+    UV:
+      serializedVersion: 2
+      x: 0.3149414
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-3-3
+    UV:
+      serializedVersion: 2
+      x: 0.3779297
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-4-0
+    UV:
+      serializedVersion: 2
+      x: 0.44091797
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-4-1
+    UV:
+      serializedVersion: 2
+      x: 0.50390625
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-4-2
+    UV:
+      serializedVersion: 2
+      x: 0.56689453
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-4-3
+    UV:
+      serializedVersion: 2
+      x: 0.6298828
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-5-0
+    UV:
+      serializedVersion: 2
+      x: 0.6928711
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-5-1
+    UV:
+      serializedVersion: 2
+      x: 0.7558594
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-5-2
+    UV:
+      serializedVersion: 2
+      x: 0.81884766
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Moon-5-3
+    UV:
+      serializedVersion: 2
+      x: 0.88183594
+      y: 0.43237305
+      width: 0.0625
+      height: 0.0625
+    X: 0
+    Y: 0
+    Width: 256
+    Height: 256
+  - Name: Prop-1
+    UV:
+      serializedVersion: 2
+      x: 0.9448242
+      y: 0.4597168
+      width: 0.037109375
+      height: 0.03515625
+    X: 754
+    Y: 256
+    Width: 152
+    Height: 144
+  - Name: Cloud
+    UV:
+      serializedVersion: 2
+      x: 0
+      y: 0.39770508
+      width: 0.08544922
+      height: 0.034179688
+    X: 0
+    Y: 0
+    Width: 350
+    Height: 140
+  - Name: Prop-0
+    UV:
+      serializedVersion: 2
+      x: 0.0859375
+      y: 0.40039062
+      width: 0.034179688
+      height: 0.03149414
+    X: 394
+    Y: 88
+    Width: 140
+    Height: 129
+  - Name: Prop-2
+    UV:
+      serializedVersion: 2
+      x: 0.12060547
+      y: 0.40576172
+      width: 0.032958984
+      height: 0.026123047
+    X: 223
+    Y: 360
+    Width: 135
+    Height: 107
+  - Name: Telescope-0
+    UV:
+      serializedVersion: 2
+      x: 0.15405273
+      y: 0.41333008
+      width: 0.014892578
+      height: 0.018554688
+    X: 449
+    Y: 204
+    Width: 61
+    Height: 76
+  - Name: Telescope-1
+    UV:
+      serializedVersion: 2
+      x: 0.1694336
+      y: 0.41333008
+      width: 0.014892578
+      height: 0.018554688
+    X: 836
+    Y: 389
+    Width: 61
+    Height: 76
+  - Name: Telescope-2
+    UV:
+      serializedVersion: 2
+      x: 0.18481445
+      y: 0.41333008
+      width: 0.015136719
+      height: 0.018554688
+    X: 311
+    Y: 453
+    Width: 62
+    Height: 76
+  - Name: Disc
+    UV:
+      serializedVersion: 2
+      x: 0.20043945
+      y: 0.41625977
+      width: 0.015625
+      height: 0.015625
+    X: 0
+    Y: 0
+    Width: 64
+    Height: 64
+  - Name: Player-0
+    UV:
+      serializedVersion: 2
+      x: 0.21655273
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-1
+    UV:
+      serializedVersion: 2
+      x: 0.22290039
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-10
+    UV:
+      serializedVersion: 2
+      x: 0.22924805
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-11
+    UV:
+      serializedVersion: 2
+      x: 0.2355957
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-2
+    UV:
+      serializedVersion: 2
+      x: 0.24194336
+      y: 0.41723633
+      width: 0.006591797
+      height: 0.0146484375
+    X: 451
+    Y: 68
+    Width: 27
+    Height: 60
+  - Name: Player-3
+    UV:
+      serializedVersion: 2
+      x: 0.24902344
+      y: 0.41723633
+      width: 0.007080078
+      height: 0.0146484375
+    X: 450
+    Y: 68
+    Width: 29
+    Height: 60
+  - Name: Player-4
+    UV:
+      serializedVersion: 2
+      x: 0.2565918
+      y: 0.41723633
+      width: 0.006591797
+      height: 0.0146484375
+    X: 451
+    Y: 68
+    Width: 27
+    Height: 60
+  - Name: Player-5
+    UV:
+      serializedVersion: 2
+      x: 0.26367188
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-6
+    UV:
+      serializedVersion: 2
+      x: 0.27001953
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-7
+    UV:
+      serializedVersion: 2
+      x: 0.2763672
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-8
+    UV:
+      serializedVersion: 2
+      x: 0.28271484
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: Player-9
+    UV:
+      serializedVersion: 2
+      x: 0.2890625
+      y: 0.41723633
+      width: 0.005859375
+      height: 0.0146484375
+    X: 453
+    Y: 68
+    Width: 24
+    Height: 60
+  - Name: White
+    UV:
+      serializedVersion: 2
+      x: 0.29541016
+      y: 0.4309082
+      width: 0.0009765625
+      height: 0.0009765625
+    X: 0
+    Y: 0
+    Width: 4
+    Height: 4

@@ -5,6 +5,7 @@
 - 大一考试关：`Assets/Scenes/FreshmanExam.unity`，两题界面、词条编辑、画路与搜索模拟。
 - 大二A循光回廊：`Assets/Scenes/SophomoreCorridor.unity`，v11回廊解谜、情境式HUD与A/B出口反馈；缺失美术暂用程序图形，详见`Docs/Sophomore-Corridor-Handoff.md`。
 - 大三A流水线见习：`Assets/Scenes/JuniorFactory.unity`，按确认的v9移植俯视工厂、完整工单与CRT终端；详见`Docs/Junior-Factory-Handoff.md`。当前为获用户认可的独立试玩，按授权随工厂分支交付；未接入主流程。
+- 大三B把月亮留在纸上：用户已认可当前正后方行走镜头v15试玩，并授权美术交接与功能分支推送。入口`Assets/Scenes/JuniorMoonV15.unity`；规则2883项、运行217项、开场60项、镜头1046样本、屋面484840项通过，详见`Docs/Junior-Moon-v15-Implementation.md`及`Docs/Junior-Moon-v15-Art-Handoff.md`。沿用分支名`feature/junior-moon-v5`，实际新基线是v15，不直接更新main。旧场景`Assets/Scenes/JuniorMoon.unity`保留；两版个人存档／照片不随仓库分发。
 - 公共学生动画：18张清理帧、11段动画、两套控制器与两个示例Prefab；尚未替换已有校园/考试关角色。
 - Unity版本：6000.6.7f1，URP、新输入系统。
 - 队友无需安装Locus。本机Locus工具和知识库不随游戏仓库分发。
@@ -19,6 +20,7 @@
 | 大二A循光回廊 | [美术资源需求](Sophomore-Corridor-Art-Handoff.md) |
 | 公共学生人物 | [动画接入、现有动作与缺口](Student-Animation-Handoff.md) |
 | 大三A流水线见习 | [美术交付与替换边界](Junior-Factory-Art-Handoff.md) |
+| 大三B把月亮留在纸上 | [v15美术需求与样张交付](Junior-Moon-v15-Art-Handoff.md)；[v15试玩、验证与缺口](Junior-Moon-v15-Implementation.md)；[旧v5资源维护说明](Junior-Moon-Art-Handoff.md) |
 
 已有文档中的“可选完善”不表示全部需要重画；按各关已接入项、缺件和待审样范围执行。毕业典礼／校园尚无本轮产出的独立美术交付专文，不把未确认的需求补写成已定任务。
 
@@ -57,11 +59,16 @@
 | `Assets/Editor/ExamTypographyPreview.cs` | 字体预览工具；非运行必需，可随维护工具一起交付 |
 | `Assets/Editor/StudentAnimationAssets.cs` | 公共动画首次生成与资源自检；已有资源不要重新生成 |
 | `Tools/CharacterAnimation/extract_frames.py` | 可重现帧提取；仅重提取时需要Python和Pillow，运行Unity游戏不需要 |
-| `ProjectSettings/EditorBuildSettings.asset` | 已把考试、循光与流水线见习场景加入构建列表；不代表已接入GameFlow |
+| `ProjectSettings/EditorBuildSettings.asset` | 已核对磁盘包含考试、循光、工厂和月亮v5／v15；不代表接入GameFlow或已构建Player |
+| `Docs/Junior-Moon-v15-Implementation.md`、`Docs/Junior-Moon-v15-Art-Handoff.md` | 当前月亮v15试玩、验证、正式美术需求及样张验收 |
+| `Docs/Junior-Moon-Handoff.md`、`Docs/Junior-Moon-Art-Handoff.md` | 旧v5历史说明与共享图集维护边界，不作为新制作基线 |
+| `Assets/Scripts/Moon/`、`Assets/Scripts/MoonV15/`、`Assets/Scenes/JuniorMoon.unity`、`Assets/Scenes/JuniorMoonV15.unity`、`Assets/Art/Moon/` | 新旧两版源码、场景、54源图层／图集、v15方向占位与Shader；包括各级.meta，不依赖Library |
+| `Assets/Editor/Moon*.cs`、`Assets/Editor/MoonV15*.cs` | 两版菜单、资源、规则／运行、v15镜头／屋面／进入检查及编辑器帧率恢复；包括.meta |
+| `Tools/Moon/`、`Docs/Prototypes/JuniorMoon-v5*`、`Docs/Prototypes/JuniorMoon-v15*`、`Docs/Prototypes/Verify-JuniorMoon-*.cjs` | v15为当前基线，v5保留；图集维护与观测／镜头检查点生成，工具维护需Python/Pillow、Node或本机Chrome，Unity运行无需这些工具 |
 
 上述新增Assets目录的同级.meta也要提交，例如`Assets/Scripts/Exam.meta`、`Assets/Art/Characters.meta`、`Assets/Art/Resources/Exam.meta`、`Assets/TextMesh Pro.meta`。不要重新生成或遗漏GUID。
 
-字体SDF不是缓存，不能为减小提交而删除；循光与工厂新增用字会使动态SDF字形数据增长，需审阅并提交必要增量。本次包含思源黑体SDF数据，保留已有GUID与原始字体；不包含本机LiberationSans自动回退变更。是否采用Git LFS应沿用团队规则，本轮未更改LFS或历史。
+字体SDF不是缓存，不能为减小提交而删除；循光与工厂新增用字会使动态SDF字形数据增长，需审阅并提交必要增量。此前工厂交付已包含必要思源字体资源。本轮月亮发布复用HEAD中已跟踪的思源原字体和动态SDF；当前本机共享SDF差异为字表／图集清理，不属于月亮新增资源，和工厂字体、LiberationSans回退改动一起保留在本机而不暂存。是否采用Git LFS应沿用团队规则，本轮未更改LFS或历史。
 
 ## 不提交
 
@@ -89,8 +96,11 @@
 
 ### 其他本机设置
 
-以下文件在之前考试交接时无内容差异，但在当前工厂工作区可能已被Unity自动更新。本次均不纳入工厂提交，不能把旧检查结论当成当前无差异：
+以下配置及共享字体可能已被Unity自动更新。本轮月亮提交不纳入这些本机差异；不为工作区干净而恢复或删除它们：
 
+- `Assets/Art/Factory/PrototypeV9/Fonts/`的本机SDF变化
+- `Assets/Art/Fonts/SourceHanSansCN/SourceHanSansCN-Regular-SDF.asset`的本机动态字表清理
+- `Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset`
 - `Assets/Settings/PC_RPAsset.asset`
 - `Assets/Settings/UniversalRenderPipelineGlobalSettings.asset`
 - `ProjectSettings/GraphicsSettings.asset`
@@ -111,7 +121,11 @@
 
 7. 打开`Assets/Scenes/JuniorFactory.unity`或`Tools/流水线见习/打开关卡`试玩工厂。编辑模式运行`自检原型与规则`与`自检界面布局`，工厂Play后运行`自检运行输入与现场通关`（会重置当前试玩订单）。最新864项规则、95项原型复刻交互、502项可读性与接单时序、111项边框／高亮／启动、472项CRT、155项运行检查通过，包含现场配置后自然生产30/30且0异常；不再沿用早期布局数字作为当前版本结果。专项菜单与覆盖见`Docs/Junior-Factory-Handoff.md`，美术见`Docs/Junior-Factory-Art-Handoff.md`。自动推进不等于真人完整通关。
 
+8. 打开`Assets/Scenes/JuniorMoonV15.unity`后Play并开始／继续；每次进入播4.2秒可跳过出门，下一晚／改期不重播；菜单只有继续和操作说明，不再提供清空本版进度入口。编辑模式跑v15原型观测／镜头／连续屋面检查，Play中跑运行输入／每次进入开场检查（自动备份还原现场和存档）。人工检查三连廊、三站固定近景、天气／改期、实拍与整理作品，详见v15两份交接。旧v5可单独打开回归，不把其存档拷入v15。
+
 ## 交接边界与剩余工作
+
+- 月亮v15为已获认可的独立2.5D试玩，正式方向人物仍缺；舞台运行时生成，尚无可逐件替换的正式Prefab。字体／纸面／天空等细节、多尺寸、独立Player、无本机工具干净克隆和当前D3D12性能尚未全部验收。不接NPC／剧情／宝典／全局存档／GameFlow，未宣称整场1:1完成。
 
 - 流水线见习只交付独立v9玩法；地面、设备与终端已使用原型导出图层及原生动态表现，人物仍为程序占位，尚未接入正式人物或团队重制美术；未接NPC、剧情、宝典三路线、大三B隐藏入口、全局星星、存档或GameFlow。未做独立Player与干净克隆验证。
 - 循光回廊本轮只做解谜与两个出口反馈，尚未接入分享会剧情、观星玩法、GameFlow和全局存档；当前场景与人物为占位表现。
@@ -128,4 +142,4 @@
 3. 执行`git diff --cached --check`检查空白/冲突标记；再用`git diff --cached -- Packages/packages-lock.json ProjectSettings/ProjectSettings.asset`复核配置范围。
 4. 可执行`git diff --cached --name-only -- Locus Packages/com.farlocus.locus Directory.Build.props`，预期没有输出。
 5. 检查场景、脚本、字体、Resources素材和.meta是完整的一组，再创建本地commit。
-6. 循光已通过`feature/sophomore-corridor`提交并推送，基线为`e20a173`；大三工厂在其上使用`feature/junior-factory-v9`开发，用户已授权将工厂与历次美术交接文档一起提交推送。本轮只发布工厂分支，不直接更新`main`、强推或重复推送旧分支。该分支包含回廊历史；创建PR前核对最新main与回廊合并状态，不以本机旧main判断远端状态。
+6. 循光`e20a173`和工厂`edfe813`已分别推送对应功能分支。本轮在工厂提交上发布`feature/junior-moon-v5`（保留历史名，内容为v15＋旧v5＋美术交接），不直接更新main、不强推、不重复发布其他分支；创建PR前核对最新main与既有功能分支合并状态，不以本机旧main判断远端状态。
